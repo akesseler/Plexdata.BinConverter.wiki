@@ -1,0 +1,5 @@
+﻿Plexdata Binary Converter
+
+
+<p><a href='http://www.plexdata.de/' target='_blank'>Copyright &#169; 2019 - plexdata.de</a></p>
+Send comments on this topic to [](mailto:?Subject=Plexdata Binary Converter)
